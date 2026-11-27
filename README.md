@@ -1,3 +1,12 @@
+> [!CAUTION]
+> # PROJECT DISCONTINUED / ARCHIVED
+>
+> **Forja is discontinued.** This repository is archived and will receive no further updates.
+>
+> In the AI tooling space, hundreds of products with the same goal appeared in a short time. Forja fell behind too fast to keep investing in it.
+>
+> There will be no new features, fixes, or support. The code stays here only as a historical reference.
+
 ```
 ███████╗ ██████╗ ██████╗      ██╗ █████╗
 ██╔════╝██╔═══██╗██╔══██╗     ██║██╔══██╗
