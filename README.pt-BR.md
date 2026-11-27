@@ -1,3 +1,12 @@
+> [!CAUTION]
+> # PROJETO DESCONTINUADO / ARQUIVADO
+>
+> **O Forja foi descontinuado.** Este repositório está arquivado e não receberá mais atualizações.
+>
+> No mercado de ferramentas de IA, surgiram centenas de produtos com o mesmo propósito em pouco tempo. O Forja ficou desatualizado rápido demais para continuar o investimento.
+>
+> Não haverá novas funcionalidades, correções nem suporte. O código permanece aqui apenas como referência histórica.
+
 # Forja
 
 [English](README.md) | [Português (Brasil)](README.pt-BR.md)
