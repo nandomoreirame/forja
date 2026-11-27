@@ -84,7 +84,7 @@ export function oauthConversation(locale: Locale): ChatMessage[] {
           kind: 'command',
           command: 'npm test -- oauth-callback',
           exitCode: 1,
-          cwd: '~/dev',
+          cwd: '~/hub',
           output:
             " FAIL  test/oauth-callback.test.ts > maps access_denied\nAssertionError: expected 'login.cancelled' to be 'login.failed'\n Tests  1 failed | 2 passed (3)",
         },
@@ -92,7 +92,7 @@ export function oauthConversation(locale: Locale): ChatMessage[] {
           kind: 'command',
           command: 'npm test -- oauth-callback',
           exitCode: 0,
-          cwd: '~/dev',
+          cwd: '~/hub',
           output: ' ✓ test/oauth-callback.test.ts (3 tests) 12ms\n Tests  3 passed (3)',
         },
       ],

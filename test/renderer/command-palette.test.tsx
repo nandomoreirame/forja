@@ -5,10 +5,10 @@ const projects = [
   {
     id: 'nandomoreira.dev',
     name: 'nandomoreira.dev',
-    path: '~/dev/projects/nandomoreira.dev',
+    path: '~/hub/projects/nandomoreira.dev',
     lastOpenedAt: '2026-10-31T12:00:00Z',
   },
-  { id: 'dev', name: 'dev', path: '~/dev', lastOpenedAt: '2026-10-30T12:00:00Z' },
+  { id: 'dev', name: 'dev', path: '~/hub', lastOpenedAt: '2026-10-30T12:00:00Z' },
 ]
 it('filters recent projects, marks the current one and selects with Enter', () => {
   const select = vi.fn()

@@ -16,7 +16,7 @@ it('creates immutable unique features with their selected recipient and first me
   expect(feature).toMatchObject({
     state: 'running',
     stage: 'planner',
-    destination: '~/dev/projects/nandomoreira.dev',
+    destination: '~/hub/projects/nandomoreira.dev',
     branch: 'feature/rate-limit-public-endpoints',
     messages: [
       { role: 'user', text: 'Rate limit public endpoints' },

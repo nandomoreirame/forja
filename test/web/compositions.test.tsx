@@ -28,7 +28,7 @@ it('sends only through explicit submit and reports text changes without side eff
   render(
     <Composer
       featureLabel="Login"
-      targetLabel="~/dev/projects/forja"
+      targetLabel="~/hub/projects/forja"
       value=""
       onChange={onChange}
       onSend={onSend}

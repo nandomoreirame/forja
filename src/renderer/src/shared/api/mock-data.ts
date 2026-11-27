@@ -20,12 +20,12 @@ export function mockProjects(locale: Locale): ProjectSnapshot[] {
     'legacy-import',
   ]
   const projects = [
-    { id: 'nandomoreira.dev', path: '~/dev/projects/nandomoreira.dev', openedAt: '2026-10-31' },
-    { id: 'dev', path: '~/dev', openedAt: '2026-10-30' },
-    { id: 'contrateum.dev', path: '~/dev/projects/contrateum.dev', openedAt: '2026-10-27' },
-    { id: 'mousai.gallery', path: '~/dev/projects/mousai.gallery', openedAt: '2026-10-22' },
-    { id: 'terminalnoir', path: '~/dev/projects/terminalnoir', openedAt: '2026-10-14' },
-    { id: 'tumodori', path: '~/dev/projects/tumodori', openedAt: '2026-09-30' },
+    { id: 'nandomoreira.dev', path: '~/hub/projects/nandomoreira.dev', openedAt: '2026-10-31' },
+    { id: 'dev', path: '~/hub', openedAt: '2026-10-30' },
+    { id: 'contrateum.dev', path: '~/hub/projects/contrateum.dev', openedAt: '2026-10-27' },
+    { id: 'mousai.gallery', path: '~/hub/projects/mousai.gallery', openedAt: '2026-10-22' },
+    { id: 'terminalnoir', path: '~/hub/projects/terminalnoir', openedAt: '2026-10-14' },
+    { id: 'tumodori', path: '~/hub/projects/tumodori', openedAt: '2026-09-30' },
   ]
   return projects.map(({ id, path, openedAt }) => {
     return {

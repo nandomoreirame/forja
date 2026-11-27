@@ -7,7 +7,7 @@ The developer needs an opinionated RPI workflow that connects Research, Plan, Im
 ## Goals
 
 - Deliver site/ with English and pt-BR landing/styleguide using the same UI components desktop screens consume.
-- Open ~/dev as one folder project and run two features against distinct selected repositories without mixing agents, artifacts, terminals or worktrees.
+- Open ~/hub as one folder project and run two features against distinct selected repositories without mixing agents, artifacts, terminals or worktrees.
 - Enforce every required approval in core, including invalidation after document/code changes.
 - Execute agent commands through Forja MCP with live observable output and separate user PTYs.
 - Restore durable state and complete the guided correction/integration cycle using the five targeted CLI adapters on Linux.
@@ -46,7 +46,7 @@ The scaffold defines SQLite settings, a health-only IPC schema, an engine interf
 
 ### P1 (MVP)
 
-1. **[REQ-001]** WHEN a folder is opened THEN the system SHALL open or focus its own project window using its canonical path, including non-Git folders such as ~/dev.
+1. **[REQ-001]** WHEN a folder is opened THEN the system SHALL open or focus its own project window using its canonical path, including non-Git folders such as ~/hub.
 2. **[REQ-002]** WHEN a feature is created or renamed THEN the system SHALL keep an immutable identity and unique artifact slug while allowing its visible tab name to change.
 3. **[REQ-003]** WHEN a feature selects a target repository THEN the system SHALL bind execution, branch and worktree to that repository and display its directory without moving the opened folder or its artifacts.
 4. **[REQ-004]** WHEN the selected feature changes THEN the system SHALL switch conversation, composer and terminal context together; background events SHALL NOT steal the selected recipient.
@@ -200,7 +200,7 @@ None in this delivery; deferred items are explicit below.
 1. Keep one npm package and root lockfile. Use `site/` for a browser-only Vite build; do not introduce workspaces or a second React installation. Site commands execute from the repository root.
 2. Put generic shadcn components in `src/shared/ui/`, tokens in `src/shared/styles/`, locale contracts in `src/shared/i18n/`, and browser-only domain compositions in `src/widgets/<slice>/`. Public `index.ts` exports are the only cross-slice entry points. Use `@forja/ui`, `@forja/widgets` and `@forja/i18n` aliases consistently in TS, Vite, electron-vite and Vitest. Neither site nor shared UI imports Electron/core/preload/Node modules.
 3. Keep desktop orchestration in `src/core/<feature>/`; use SQLite as a single core-owned writer, versioned JSON for workflow state, and relational identities/events for efficient ownership and pagination. Files are the artifact content source; SQLite stores versions, provenance, approval hashes and histories.
-4. A window project is the canonical opened folder; a feature has separate artifact-root and target-repository identities. Canonicalize symlinks and never treat `~/dev` as an inferred multi-project workspace. User configuration may explicitly authorize artifact roots outside the folder through existing RPI paths; show that boundary and require permission rather than following arbitrary model paths.
+4. A window project is the canonical opened folder; a feature has separate artifact-root and target-repository identities. Canonicalize symlinks and never treat `~/hub` as an inferred multi-project workspace. User configuration may explicitly authorize artifact roots outside the folder through existing RPI paths; show that boundary and require permission rather than following arbitrary model paths.
 5. Forja MCP is a scoped local gateway with random per-run credentials, loopback binding, revocation and bounded requests. Tools read workflow state, publish permitted artifacts, request handoffs and run allowed commands. Agents cannot approve state. Ordinary existing MCP connectors remain subject to capability/role policy, never blindly inherited as an escape hatch.
 6. Execute arbitrary development commands only through a core supervisor bound to a feature capability and authorized cwd. This is an audited local development tool, not a complete hostile-code OS sandbox. A denylist of command strings is not proof of filesystem/Git isolation. Controlled mode must actually restrict native shell routes; privileged Git integration is a separate human operation. Discover any remaining native-tool bypass before claiming an adapter is controlled.
 7. Use owned process groups for managed commands, node-pty for user shells, xterm for terminal presentation, bounded chunk logs and explicit background-server ownership. A durable process record is not a restored live process.

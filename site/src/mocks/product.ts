@@ -3,7 +3,7 @@ import { getDictionary, type Locale } from '@/shared/i18n'
 const localized = {
   en: {
     features: ['Login with OAuth', 'Catalog search'],
-    targetPath: '~/dev/projects/forja',
+    targetPath: '~/hub/projects/forja',
     worktree: '~/.worktrees/login-oauth',
     specName: 'login-oauth/SPEC.md',
     skillName: 'rpi-implement',
@@ -19,7 +19,7 @@ const localized = {
   },
   'pt-br': {
     features: ['Login com OAuth', 'Busca no catálogo'],
-    targetPath: '~/dev/projects/forja',
+    targetPath: '~/hub/projects/forja',
     worktree: '~/.worktrees/login-oauth',
     specName: 'login-oauth/SPEC.md',
     skillName: 'rpi-implement',

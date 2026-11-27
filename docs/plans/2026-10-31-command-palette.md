@@ -122,7 +122,7 @@ import { expect, it, vi } from 'vitest'
 import { CommandPalette } from '../../src/renderer/src/features/command-palette'
 const projects = [
   { id: 'acme-api', name: 'acme-api', path: '~/projects/acme-api', lastOpenedAt: '2026-10-31T12:00:00Z' },
-  { id: 'dev', name: 'dev', path: '~/dev', lastOpenedAt: '2026-10-30T12:00:00Z' },
+  { id: 'dev', name: 'dev', path: '~/hub', lastOpenedAt: '2026-10-30T12:00:00Z' },
 ]
 it('filters recent projects, marks the current one and runs the selection', () => {
   const onSelectProject = vi.fn()

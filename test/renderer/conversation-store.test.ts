@@ -168,7 +168,7 @@ it('creates manual shells as idle tabs in the feature directory', async () => {
   const store = await setup()
   store.getState().addShell('feature-1')
   const shell = store.getState().snapshot!.features[0].terminals.at(-1)!
-  expect(shell).toMatchObject({ kind: 'shell', label: 'zsh', state: 'draft', cwd: '~/dev' })
+  expect(shell).toMatchObject({ kind: 'shell', label: 'zsh', state: 'draft', cwd: '~/hub' })
   expect(store.getState().terminalTabs['feature-1']).toBe(shell.id)
 })
 it('streams a code block from the Implementer and a command run from the Tester', async () => {

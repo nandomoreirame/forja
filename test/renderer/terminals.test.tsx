@@ -106,7 +106,7 @@ it('adds a mock shell to a project without features in the browser build', async
   fireEvent.click(await screen.findByRole('button', { name: 'Toggle terminals' }))
   expect(screen.getByRole('tab', { name: /zsh/ })).toHaveAttribute('aria-selected', 'true')
   expect(screen.getByRole('region', { name: 'Terminals' })).toHaveTextContent(
-    '~/dev/projects/contrateum.dev $',
+    '~/hub/projects/contrateum.dev $',
   )
 })
 

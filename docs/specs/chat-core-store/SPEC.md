@@ -24,7 +24,7 @@ Slice 02 of the chat workflow (parent spec `docs/specs/chat-workflow/SPEC.md`, a
 
 ### P1 (MVP)
 
-1. **[REQ-001]** WHEN a folder is opened THEN the system SHALL open or focus its own project window by canonical path, including non-Git folders such as `~/dev`.
+1. **[REQ-001]** WHEN a folder is opened THEN the system SHALL open or focus its own project window by canonical path, including non-Git folders such as `~/hub`.
 2. **[REQ-002]** WHEN the user sends the first prompt of a New chat THEN the system SHALL create a chat with an immutable identity, a unique slug and a visible name derived from the prompt, in phase `talk` unless the prompt mentions an RPI agent, and persist the prompt as its first turn.
 3. **[REQ-003]** WHEN chats are listed THEN the system SHALL return every non-archived chat of the project ordered by attention (waiting, running, then by last activity), with phase, state, agent of the phase, tool and outputs, whether or not its tab is open.
 4. **[REQ-004]** WHEN a chat is renamed THEN the system SHALL change only its visible name, keeping its identity, slug, outputs and branch.

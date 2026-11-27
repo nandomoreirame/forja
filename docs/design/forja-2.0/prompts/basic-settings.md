@@ -13,7 +13,7 @@ COMPOSIÇÃO:
 - Substitua APENAS o histórico da área central pelo formulário de configurações abaixo.
 - Preserve o painel Git à direita da feature selecionada. Esse painel é contexto somente leitura, não um formulário de configuração do projeto.
 - Preserve o ÚNICO compositor global fixo/flutuante na base da área central, acima da statusbar. Ele deve permanecer idêntico à tela aprovada e não esconder campos ou botões. O formulário tem rolagem própria acima dele.
-- Statusbar existente: 32px, ~/dev à esquerda, UTF-8 à direita.
+- Statusbar existente: 32px, ~/hub à esquerda, UTF-8 à direita.
 - NÃO renderize chat/conversas adicionais nesta tela.
 
 CONTEÚDO EXATO DO FORMULÁRIO:
@@ -50,7 +50,7 @@ Não incluir nenhuma outra configuração. Em particular, sem conhecimento do pr
 
 COMPOSITOR GLOBAL, PRESERVAR EXATAMENTE O APROVADO:
 
-- Combobox fechado "Implementador"; contexto "Login com OAuth"; destino "~/dev/projects/forja".
+- Combobox fechado "Implementador"; contexto "Login com OAuth"; destino "~/hub/projects/forja".
 - Placeholder "Envie uma instrução, @ para selecionar um agente".
 - Dica "Ctrl+Enter para enviar" e botão "Enviar".
 - Conversar no compositor NÃO altera configurações. O agente continua trabalhando na feature, sem acesso ao formulário e sem receber automaticamente seus valores.

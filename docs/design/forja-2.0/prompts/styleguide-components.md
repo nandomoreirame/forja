@@ -51,8 +51,8 @@ SEÇÃO 3: ESTRUTURA DO APP, AMOSTRAS ISOLADAS
 - Topbar: fragmento compacto idêntico ao aprovado, FORJA v2.0, command bar "dev", engrenagem. Sem setas esquerda/direita.
 - FeatureTabs: "Login com OAuth" ativa e "Busca no catálogo" inativa. São features, NÃO agentes. Mostrar nome, estado, hover e focus em amostras discretas; não desenhar editor de rename aberto.
 - SidebarRow: agente Implementador selecionado, "Executando"; documento login-oauth/SPEC.md com status "Aprovada"; skill rpi-implement somente leitura. Uma linha de cada, sem repetir sidebar inteira.
-- FeatureContext: "Login com OAuth", "Guiado", "Destino: ~/dev/projects/forja", "Branch: feature/login-oauth", linha Research -> Planner -> Implementer -> Tester -> Reviewer.
-- Statusbar: altura 32px, ~/dev e UTF-8. Não acrescentar métricas.
+- FeatureContext: "Login com OAuth", "Guiado", "Destino: ~/hub/projects/forja", "Branch: feature/login-oauth", linha Research -> Planner -> Implementer -> Tester -> Reviewer.
+- Statusbar: altura 32px, ~/hub e UTF-8. Não acrescentar métricas.
 
 SEÇÃO 4: CONVERSA E COMPOSITOR
 

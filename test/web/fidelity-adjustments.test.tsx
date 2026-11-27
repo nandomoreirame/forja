@@ -37,7 +37,7 @@ it('shows the workflow mode and marks only the current cycle stage', () => {
     <FeatureContext
       title="Login with OAuth"
       mode="Guided"
-      rows={[{ label: 'Destination', value: '~/dev/projects/forja' }]}
+      rows={[{ label: 'Destination', value: '~/hub/projects/forja' }]}
       cycleLabel="Cycle"
       cycle={[
         { label: 'Research', state: 'done' },
@@ -61,7 +61,7 @@ it('labels the composer target so it is not confused with the opened folder', ()
   render(
     <Composer
       featureLabel="Login"
-      targetLabel="~/dev/projects/forja"
+      targetLabel="~/hub/projects/forja"
       targetPrefix="Destination"
       value=""
       onChange={() => {}}
@@ -69,8 +69,8 @@ it('labels the composer target so it is not confused with the opened folder', ()
       placeholder="Send an instruction"
     />,
   )
-  expect(screen.getByText('~/dev/projects/forja').parentElement).toHaveTextContent(
-    'Destination: ~/dev/projects/forja',
+  expect(screen.getByText('~/hub/projects/forja').parentElement).toHaveTextContent(
+    'Destination: ~/hub/projects/forja',
   )
 })
 
@@ -140,7 +140,7 @@ it('renders no agent selector: the chat phase or an @ mention picks the agent', 
   render(
     <Composer
       featureLabel="Login"
-      targetLabel="~/dev/projects/forja"
+      targetLabel="~/hub/projects/forja"
       value=""
       onChange={() => {}}
       onSend={() => {}}
@@ -154,7 +154,7 @@ it('renders the send shortcut inside the hint as a keyboard chip', () => {
   render(
     <Composer
       featureLabel="Login"
-      targetLabel="~/dev/projects/forja"
+      targetLabel="~/hub/projects/forja"
       value=""
       onChange={() => {}}
       onSend={() => {}}

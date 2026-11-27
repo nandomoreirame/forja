@@ -11,7 +11,7 @@ PRESERVAR SEM REDESIGN:
 - Contexto da feature, linha de etapas Research -> Planner -> Implementer -> Tester -> Reviewer.
 - Painel Git à direita e seus metadados.
 - Histórico existente do Implementador com as mesmas mensagens e evento "Testador solicitou correção · Rodada 1 de 3" e link "Ver solicitação". Não criar mensagens novas ou avatares.
-- Statusbar 32px na base da janela: ~/dev à esquerda, UTF-8 à direita.
+- Statusbar 32px na base da janela: ~/hub à esquerda, UTF-8 à direita.
 
 ÚNICA MUDANÇA ESTRUTURAL:
 Acrescentar um painel inferior recolhível "Terminal", SOMENTE dentro da área central, com abas para shell manual e execuções MCP do agente. Mantenha o ÚNICO compositor global da tela aprovada, sempre visível imediatamente ACIMA desse painel.
@@ -30,7 +30,7 @@ O histórico pode ocupar menos altura; NÃO aumentar arbitrariamente a altura da
 COMPOSITOR GLOBAL:
 Preservar componentes, textos e aparência do aprovado. Reduzir apenas a altura ociosa se necessário para caber com o terminal.
 
-- Combobox fechado "Implementador", contexto "Login com OAuth", destino "~/dev/projects/forja".
+- Combobox fechado "Implementador", contexto "Login com OAuth", destino "~/hub/projects/forja".
 - Placeholder EXATO "Envie uma instrução, @ para selecionar um agente".
 - Dica "Ctrl+Enter para enviar" e botão âmbar "Enviar".
 - O compositor envia instruções ao agente. NÃO é um terminal, não recebe prompt de shell e não deve ser duplicado em cada aba de execução.
@@ -50,7 +50,7 @@ Não inventar botão + para novos shells, split terminal, seleção de shell, li
 CONTEÚDO EXATO DA ABA ATIVA DO AGENTE:
 Faixa compacta de metadados, sem cards:
 "Agente: Implementador" | "Via MCP do Forja" | "Em execução".
-"CWD: ~/dev/projects/forja/.worktrees/login-oauth".
+"CWD: ~/hub/projects/forja/.worktrees/login-oauth".
 "Comando: npm run dev".
 Ação pequena "Parar processo" no canto direito do painel, distinta da ação "Interromper" do agente no histórico.
 Área de saída somente leitura, monoespaçada, fundo preto:

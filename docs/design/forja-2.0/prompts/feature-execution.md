@@ -9,7 +9,7 @@ ELEMENTOS A PRESERVAR:
 1. Topbar existente: marca FORJA v2.0 à esquerda, command bar com nome "dev" e dica Ctrl+Shift+P, engrenagem de configurações à direita. SEM setas voltar/avançar. Não adicionar controles de janela, barra de navegação, segundo cabeçalho global ou menus novos.
 2. Sidebar esquerda com largura e estilo existentes: pasta aberta "dev"; seções dos cinco agentes fixos, especificações, planos e habilidades. Acrescente somente a seção "REVISÕES", usando exatamente o mesmo padrão das outras seções. Não adicione botão de criar agente, instalar skills ou onboarding. O vínculo existente de editar agentes pode se chamar "Configurar agentes".
 3. Painel Git à direita: reutilize o painel atual; apenas preencha com o repositório, worktree e branch da feature ativa. Não invente um novo painel de métricas, diff ou terminal.
-4. Statusbar: manter padrão existente, altura 32px e texto legível de aproximadamente 13px; pasta aberta ~/dev à esquerda e UTF-8 à direita.
+4. Statusbar: manter padrão existente, altura 32px e texto legível de aproximadamente 13px; pasta aberta ~/hub à esquerda e UTF-8 à direita.
 
 ALTERAÇÕES SOLICITADAS, SOMENTE ESTAS:
 A. ABAS POR FEATURE:
@@ -23,10 +23,10 @@ Um indicador pequeno de atividade/estado basta, sem texto excessivo e sem ícone
 B. CONTEXTO DA FEATURE:
 Imediatamente abaixo das abas, uma faixa compacta dentro do painel central, sem cards:
 "Login com OAuth" e "Guiado".
-"Destino: ~/dev/projects/forja" e "Branch: feature/login-oauth".
+"Destino: ~/hub/projects/forja" e "Branch: feature/login-oauth".
 Uma linha discreta de etapas: "Research ✓  →  Planner ✓  →  Implementer •  →  Tester  →  Reviewer".
 A linha mostra andamento, não são mais cinco abas.
-O diretório aberto na janela é ~/dev. O destino Git desta feature é ~/dev/projects/forja. NÃO confundir os dois.
+O diretório aberto na janela é ~/hub. O destino Git desta feature é ~/hub/projects/forja. NÃO confundir os dois.
 Outra feature pode apontar a outro repositório. Não colocar seletor de projeto no compositor.
 
 C. SIDEBAR NO CONTEXTO DA FEATURE ATIVA:
@@ -35,7 +35,7 @@ ESPECIFICAÇÕES: "login-oauth/SPEC.md" com status "Aprovada".
 PLANOS: "login-oauth.md" com status "Aprovado".
 REVISÕES: "login-oauth.md" com status "Correção solicitada".
 HABILIDADES: "rpi-implement", "test-driven-development", "git". Visualização somente leitura, SEM adicionar/editar skills.
-Os artefatos ficam em ~/dev/docs; o destino Git permanece outro diretório.
+Os artefatos ficam em ~/hub/docs; o destino Git permanece outro diretório.
 Usar linhas compactas, NÃO transformar listas em cards.
 
 D. CONVERSA E RASTREABILIDADE:
@@ -60,15 +60,15 @@ Dentro do compositor:
 - Identificação discreta "Login com OAuth".
 - Placeholder EXATO: "Envie uma instrução, @ para selecionar um agente".
 - Rodapé do campo: "Ctrl+Enter para enviar" e botão âmbar "Enviar".
-- Diretório destino legível "~/dev/projects/forja" em metadado compacto do compositor.
+- Diretório destino legível "~/hub/projects/forja" em metadado compacto do compositor.
 O combobox está FECHADO nesta tela. Não desenhar dropdown aberto nem opções extras.
 O destinatário acompanha o agente ativo da feature selecionada. Outra aba em execução não muda essa seleção.
 Não adicionar upload, microfone, ditado, Turbo, anexos, escolha de modelo, escolha de projeto, contador de tokens ou ações / não solicitadas.
 
 F. PAINEL GIT EXISTENTE:
 Repositório: "forja".
-Diretório: "~/dev/projects/forja".
-Worktree: "~/dev/projects/forja/.worktrees/login-oauth".
+Diretório: "~/hub/projects/forja".
+Worktree: "~/hub/projects/forja/.worktrees/login-oauth".
 Branch: "feature/login-oauth".
 Destino: "release/2.0".
 Estado: "Em implementação".

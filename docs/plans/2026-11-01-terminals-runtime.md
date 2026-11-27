@@ -174,9 +174,9 @@ import { render, screen } from '@testing-library/react'
 import { expect, it } from 'vitest'
 import { CommandView } from '../../src/renderer/src/features/terminal/command-view'
 it('shows command, folder, live output and exit code without accepting input', () => {
-  render(<CommandView locale="en" execution={{ id: 'e1', command: 'npm test', cwd: '~/dev/app', state: 'completed', exitCode: 0, chunks: ['ok\n'], truncated: true }} />)
+  render(<CommandView locale="en" execution={{ id: 'e1', command: 'npm test', cwd: '~/hub/app', state: 'completed', exitCode: 0, chunks: ['ok\n'], truncated: true }} />)
   expect(screen.getByText('npm test')).toBeInTheDocument()
-  expect(screen.getByText('~/dev/app')).toBeInTheDocument()
+  expect(screen.getByText('~/hub/app')).toBeInTheDocument()
   expect(screen.getByText(/exit 0/)).toBeInTheDocument()
   expect(screen.getByText(/Output truncated/)).toBeInTheDocument()
   expect(document.querySelector('[data-slot="command-view"]')).toHaveAttribute('aria-readonly', 'true')

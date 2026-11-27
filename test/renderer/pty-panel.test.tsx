@@ -50,7 +50,7 @@ const api = {
     status: 'started' as const,
     id: 'pty-1',
     shell: 'zsh',
-    cwd: '/home/dev',
+    cwd: '/HOME/hub',
   })),
   write: vi.fn(),
   resize: vi.fn(),
@@ -88,8 +88,8 @@ it('starts a real shell in the feature directory for a new terminal and closes i
   render(<WorkbenchPage source={createMockSource({ locale: 'en' })} initialProjectId="dev" />)
   fireEvent.click(await screen.findByRole('button', { name: 'Toggle terminals' }))
   fireEvent.click(screen.getByRole('button', { name: 'New terminal' }))
-  await waitFor(() => expect(api.create).toHaveBeenCalledWith({ cwd: '~/dev', cols: 80, rows: 24 }))
-  expect(screen.getByRole('region', { name: 'Terminals' })).not.toHaveTextContent('~/dev $')
+  await waitFor(() => expect(api.create).toHaveBeenCalledWith({ cwd: '~/hub', cols: 80, rows: 24 }))
+  expect(screen.getByRole('region', { name: 'Terminals' })).not.toHaveTextContent('~/hub $')
   act(() => emitData({ id: 'pty-1', data: 'prompt$ ' }))
   expect(xterm.written).toContain('prompt$ ')
   act(() => xterm.input?.('ls\r'))
@@ -159,7 +159,7 @@ it('opens a project shell in the project folder when no feature is selected', as
   fireEvent.click(await screen.findByRole('button', { name: 'Toggle terminals' }))
   await waitFor(() =>
     expect(api.create).toHaveBeenCalledWith({
-      cwd: '~/dev/projects/contrateum.dev',
+      cwd: '~/hub/projects/contrateum.dev',
       cols: 80,
       rows: 24,
     }),

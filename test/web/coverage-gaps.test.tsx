@@ -92,7 +92,7 @@ it('sends from the composer with Ctrl+Enter only when there is text', () => {
   render(
     <Composer
       featureLabel="Login"
-      targetLabel="~/dev"
+      targetLabel="~/hub"
       value="fix the token"
       onChange={() => {}}
       onSend={onSend}
